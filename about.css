@@ -1,0 +1,99 @@
+/* Base styles */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: #000000;
+    background-color: #ffffff;
+    line-height: 1.5;
+    margin: 20px;
+    padding: 0;
+}
+
+figure {
+    margin: 0 0 20px 0;
+}
+
+img {
+    max-width: 50%;
+    height: 20px;
+    display: block;
+    margin-bottom: 4px;
+}
+
+figcaption {
+    font-size: 1.1rem;
+}
+
+
+.menu-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Headings */
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* Trivia Dropdown */
+summary {
+    cursor: pointer;
+    font-weight: normal;
+    outline: none;
+}
+
+/* Divider Line */
+.divider {
+    border: 0;
+    border-top: 1px solid #999999;
+    margin: 25px 0;
+}
+
+/* Table Design */
+.menu-table {
+    border-collapse: collapse;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.menu-table th, 
+.menu-table td {
+    border: 1px solid #7c7c7c;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+/* Specific Table Rows and Cells */
+.table-header {
+    text-align: center;
+    font-weight: normal;
+    color: #555555;
+}
+
+.column-headers th {
+    font-weight: bold;
+}
+
+.category-cell {
+    font-weight: bold;
+}
+
+.menu-table td:nth-child(2),
+.menu-table td:nth-child(3) {
+    color: #666666;
+}
+
+.footer-cell {
+    color: #666666;
+}
+
+/* Back to Top Link */
+.back-link {
+    color: #0000ee;
+    text-decoration: underline;
+    display: inline-block;
+    margin-top: 30px;
+}

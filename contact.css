@@ -1,0 +1,149 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+fieldset {
+    border: 1px solid #767676;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+legend {
+    padding: 0 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label {
+    width: 60px;
+    font-size: 1.1rem;
+}
+
+.form-group input {
+    width: 200px;
+    padding: 3px 5px;
+    border: 1px solid #767676;
+}
+
+/* Textarea Layout Modification */
+.form-group.message-group {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.form-group.message-group label {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.form-group textarea {
+    width: 250px;
+    padding: 5px;
+    border: 1px solid #767676;
+    resize: both;
+}
+
+/* Placeholder text color mimicking basic browser defaults */
+input::placeholder, textarea::placeholder {
+    color: #a9a9a9;
+}
+
+/* Button Styling */
+.form-buttons {
+    margin-bottom: 40px;
+}
+
+button {
+    background-color: #f0f0f0;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    padding: 2px 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-right: 5px;
+}
+
+button:active {
+    background-color: #e0e0e0;
+}
+
+/* Location Section Styling */
+.location-section {
+    margin-bottom: 20px;
+}
+
+address {
+    font-style: normal;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.italic {
+    font-style: italic;
+    margin: 0;
+}
+
+address p {
+    margin: 0;
+}
+
+a {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #551a8b;
+}
+
+figure {
+    margin: 0 0 20px 0;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+    display: block;
+    margin-bottom: 8px;
+}
+
+figcaption {
+    font-size: 1.1rem;
+}
+
+.back-to-top {
+    font-size: 1.1rem;
+}
+
+/* Footer Styling */
+footer {
+    border-top: 1px solid #767676;
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+
+footer p {
+    margin: 0;
+}

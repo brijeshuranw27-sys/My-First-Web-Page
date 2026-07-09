@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LTS - Our Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <header>
+        <h1>Little Coffee Shop Abouts</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About LTS</a></li>
+                <li><a href="about.html">Our Menu</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <figure>
+            <!-- Replace 'coffee.jpg' with your actual image path -->
+            <img src="Beaten-Coffee.jpg" alt="A tray of fresh coffee with sweets and cookies">
+            <figcaption>A Tray of Tasty Coffee</figcaption>
+        </figure>
+
+        <hr>
+
+    <main class="menu-container">
+        <!-- About Section -->
+        <section class="about-section">
+            <p>
+                <abbr title="Little Coffee Shop">LTS</abbr> was founded in 2022. Our shop was built from a <strong>love of coffee</strong> ☕☕☕. We hope our shop adds a unique and interesting place to our little town.
+            </p>
+        </section>
+
+        <!-- Trivia Section -->
+        <section class="trivia-section">
+            <h2>Coffee Trivia</h2>
+            <details>
+                <summary>When did coffee first appear in the United States?</summary>
+                <p>The first mention of coffee in the United States was in 1807 in a newspaper article.</p>
+            </details>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Menu Section -->
+        <section class="menu-section">
+            <h2>Our Menu</h2>
+            
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th colspan="3" class="table-header">Our Coffee</th>
+                    </tr>
+                    <tr class="column-headers">
+                        <th>Tacos</th>
+                        <th><abbr title="Quantity">Qty</abbr></th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Beaten Coffee -->
+                    <tr>
+                        <td rowspan="3" class="category-cell">Beaten</td>
+                        <td>1</td>
+                        <td>$1.50</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$2.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$3.25</td>
+                    </tr>
+                    <!-- Soft Coffee -->
+                    <tr>
+                        <td rowspan="3" class="category-cell">Soft</td>
+                        <td>1</td>
+                        <td>$2.00</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>$4.50</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3" class="footer-cell">Cookies &amp; Sweets $2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- Navigation Link -->
+        <footer>
+            <a href="#top" class="back-link">Back to Top</a>
+        </footer>
+    </main>
+
+</body>
+</html>
